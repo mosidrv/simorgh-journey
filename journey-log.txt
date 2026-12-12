@@ -9,7 +9,7 @@ Water: Checked
 Bread: Checked
 Camp: Ready
 Watch: Active
-Formation: Stable
+Formation: Falcon leads the scouting line
 Supplies: Checked
 Song: Final 
 Next checkpoint: Valley of Knowledge
