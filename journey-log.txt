@@ -9,7 +9,7 @@ Water: Checked
 Bread: Checked
 Camp: Ready
 Watch: Active
-Formation: Stable
+Formation: Nightingale leads the song line
 Supplies: Checked
 Song: Final 
 Next checkpoint: Valley of Knowledge
