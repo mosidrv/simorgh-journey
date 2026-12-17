@@ -1,0 +1,3 @@
+SIGNAL GUIDE
+One lantern: Stop
+Two lanterns: Move
