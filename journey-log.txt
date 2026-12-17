@@ -3,7 +3,7 @@ Departure: Confirmed
 Guide: Hudhud
 Destination: Mount Qaf
 Map: Reviewed
-Current valley: Love
+Current valley: Detachment
 Weather: Clear
 Water: Checked
 Bread: Checked
@@ -12,4 +12,4 @@ Watch: Active
 Formation: Nightingale sings while Falcon scouts
 Supplies: Checked
 Song: Final 
-Next checkpoint: Valley of Knowledge
+Next checkpoint: Valley of Unity
