@@ -1,0 +1,5 @@
+SHARING CHECKLIST
+Review changes
+Commit locally
+Pull before push
+Verify remote
