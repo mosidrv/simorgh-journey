@@ -1,3 +1,4 @@
 CARAVAN REGISTRY
 Arrivals: 30
 Last traveler: Mount Qaf Pilgrim
+Role: Route recorder
