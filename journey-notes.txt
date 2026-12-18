@@ -1,2 +1,3 @@
 JOURNEY NOTES
 Unity checkpoint: Confirmed
+Remote checkpoint: Reviewed
